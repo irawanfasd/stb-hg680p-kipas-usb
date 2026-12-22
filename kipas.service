@@ -1,0 +1,10 @@
+[Unit]
+Description=Kontrol kipas USB berdasarkan suhu
+
+[Service]
+ExecStart=/usr/local/bin/kipas.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
